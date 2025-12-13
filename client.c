@@ -1,4 +1,3 @@
-// client.c
 // Basic TCP client: connects to server and sends messages.
 
 #include <stdio.h>
